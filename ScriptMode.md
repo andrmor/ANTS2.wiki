@@ -38,7 +38,7 @@ Right-clicking a on *Key* allows to copy it to the clipboard.
 
 A set of script examples can be accessed by clicking the **Examples** button.
 
-[[https://github.com/andrmor/ANTS2/blob/master/Wiki/ScriptWindow.png]]
+[[img/ScriptWindow.png]]
 
 ----
 Back to [Main page](Home)
