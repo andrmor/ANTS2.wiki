@@ -14,12 +14,16 @@ Back to [How to guides](HowTo)
 
  5. Configure ants2 project: 
     * Open ants2.pro in QtCreator (installed automatically with Qt package)
-    * Check that the path to Root is correct:<br>
-    `#---CERN ROOT---`<br>
-    `win32 {`<br>
-    `    INCLUDEPATH += c:/root/include`<br>
-    `    LIBS += -Lc:/root/lib/`<br>
+    * Check that the path to Root is correct:
+
+```
+    #---CERN ROOT---
+    win32 {
+        INCLUDEPATH += c:/root/include
+        LIBS += -Lc:/root/lib/
+```
+
  6. To run ANTS2, activate “Run” in the “Build” tab of the main menu (or press Ctrl+R)
 
 ----
-Back to [How to guides](HowTo)`
+Back to [How to guides](HowTo)
