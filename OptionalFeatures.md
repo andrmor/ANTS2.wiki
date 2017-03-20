@@ -46,7 +46,7 @@ CONFIG += ants2_eigen3
  + Rebuild ANTS2:<br>
    Do _Clean All_, then _Run qmake_ and _Build All_ from the **Build** menu of the QtCreator.
 
-## Event reconstruction/filtering using kNN algorithm:
+## Event reconstruction/filtering using kNN algorithm
 + Download [FLANN](http://www.cs.ubc.ca/research/flann/) library.
 + Enable FLANN in ANTS2. Look for the following line in the top of ants2.pro and remove the '#' sign in the beginning of the line:
 
