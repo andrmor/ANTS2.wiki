@@ -7,7 +7,12 @@ Back to [How to guides](HowTo)
  2. Download and install [Qt package](https://www.qt.io/download-open-source/#section-2)<br>
     **Important**! Select Windows 32-bit version (requires by CERN ROOT) for the MSVC compiler: e.g., _Qt 5.8.0 for Windows 32-bit (VS 2013, 947 MB)_
  3. Download and install [CERN ROOT](http://root.cern.ch/drupal/content/downloading-root)<br>
-    **Important**! Select Root 5 (Root 6 is not available for Windows), version for "Windows Visual Studio 2013", "Release" (do NOT use debug version): _e.g. root_v5.34.36.win32.vc12.exe_
+    **Important**! Select Root 5 (Root 6 is not available for Windows), version for "Windows Visual Studio 2013", "Release" (do NOT use debug version): e.g.,  _root_v5.34.36.win32.vc12.exe_
+ 4. Download ANTS2 source from this site.
+
+ 5. Configure ants2 project: 
+    * Open ants2.pro in QtCreator (installed automatically with Qt package)
+    * Check that the path to Root is correct:
 
 ----
 Back to [How to guides](HowTo)
