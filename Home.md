@@ -3,7 +3,7 @@
 ----
  * [How-to guides](HowTo)
 
- * [A guide to ANTS2 GUI](GuiWindows)
+ * [GUI](GuiWindows)
 
  * [Script mode](ScriptMode)
 
