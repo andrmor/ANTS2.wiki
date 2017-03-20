@@ -52,7 +52,11 @@ CONFIG += ants2_eigen3
 
 ```
 CONFIG += ants2_flann        #enables FLANN
-• Configure the path in ants.pro:
+```
+
+ + Configure the path in ants.pro:
+
+```
 #---FLANN---
 ants2_fann {
     win32 {
