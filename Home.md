@@ -1,9 +1,9 @@
 # Welcome to ANTS2 wiki
 
 ----
- * [A guide to ANTS2 GUI](GuiWindows)
-
  * [How-to guides](HowTo)
+
+ * [A guide to ANTS2 GUI](GuiWindows)
 
  * [Script mode](ScriptMode)
 
