@@ -58,6 +58,27 @@ CONFIG += ants2_flann        #enables FLANN
 
 ```
 #---FLANN---
+ants2_flann {
+     win32 {
+        LIBS += -LC:/FLANN/lib -lflann
+        INCLUDEPATH += C:/FLANN/include
+```
+
++ Rebuild ANTS2:<br>
+   Do _Clean All_, then _Run qmake_ and _Build All_ from the **Build** menu of the QtCreator.
+
+## Event reconstruction using artificial neural networks
++ Download and install [FANN](http://leenissen.dk/fann/html/files2/installation-txt.html) library.
++ Enable FANN in ANTS2. Look for the following line in the top of ants2.pro and remove the '#' sign in the beginning of the line:
+
+```
+CONFIG += ants2_fann        #enables FANN
+```
+
++ Configure the path in ants.pro:
+
+```
+#---FANN---
 ants2_fann {
     win32 {
         LIBS += -Lc:/FANN-2.2.0-Source/bin/ -lfannfloat
