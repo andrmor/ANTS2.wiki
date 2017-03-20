@@ -20,7 +20,7 @@ Back to [How to](HowTo)
 #---CUDA---
 ants2_cuda {
     #Path to CUDA toolkit:
-    win32 { CUDA_DIR = "C:/cuda/toolkit" }        # AVOID SPACES IN THE PATH during toolkit installation!
+    win32 { CUDA_DIR = "C:/cuda/toolkit" }
     linux-g++ || unix { CUDA_DIR = $$system(which nvcc | sed 's,/bin/nvcc$,,') }
 ```
 
