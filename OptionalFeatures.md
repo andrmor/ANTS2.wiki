@@ -43,9 +43,28 @@ CONFIG += ants2_eigen3
      linux-g++ || unix { INCLUDEPATH += /usr/include/eigen3 } 
 ```
 
+ + Rebuild ANTS2:<br>
+   Do _Clean All_, then _Run qmake_ and _Build All_ from the **Build** menu of the QtCreator.
 
-•Rebuild ANTS2:
- Clean_All/ Run_qmake/ Build_All from the “Build” menu of QtCreator
+## Event reconstruction/filtering using kNN algorithm:
++ Download [FLANN](http://www.cs.ubc.ca/research/flann/) library.
++ Enable FLANN in ANTS2. Look for the following line in the top of ants2.pro and remove the '#' sign in the beginning of the line:
+
+```
+CONFIG += ants2_flann        #enables FLANN
+• Configure the path in ants.pro:
+#---FLANN---
+ants2_fann {
+    win32 {
+        LIBS += -Lc:/FANN-2.2.0-Source/bin/ -lfannfloat
+        INCLUDEPATH += c:/FANN-2.2.0-Source/src/include
+        DEFINES += NOMINMAX
+     }
+     linux-g++ || unix { LIBS += -lfann }
+```
+
++ Rebuild ANTS2:<br>
+   Do _Clean All_, then _Run qmake_ and _Build All_ from the **Build** menu of the QtCreator.
 
 
 ----
