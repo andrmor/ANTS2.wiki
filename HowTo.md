@@ -9,6 +9,8 @@ Back to [Main page](Home)
 
 * [Configure optional features of ANTS2](OptionalFeatures)
 
+* [Configure and fir LRFs in the old LRF module](OldLrfHowto)
+
 * [Configure and fit LRFs in the new LRF module](NewLRFHowTo)
 
 
