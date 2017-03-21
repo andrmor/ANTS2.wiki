@@ -2,9 +2,11 @@
 
 ----
 
+ * [Package highlights](Ants2Highlights)
+
  * [How-to guides](HowTo)
 
- * [GUI](GuiWindows)
+ * [Guide to GUI](GuiWindows)
 
  * [Script mode](ScriptMode)
 
