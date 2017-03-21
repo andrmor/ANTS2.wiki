@@ -3,11 +3,11 @@ Back to [Hot-to guides](HowTo)
 ----
 # How-to configure and and fit LRFs in the old LRF module
 
-Say you’ve made a geometry model of a camera (or just opened one from the examples) and now want to check how good the statistical reconstruction can perform in it. Let’s start by making the detector response model in the form of a set of LRFs.
+Say you have made a geometry model of a camera (or just opened one from the examples) and now want to check how good the statistical reconstruction can perform in it. Let us start by making the detector response model in the form of a set of LRFs.
 
-First of all you need simulated data to fit. Go to the **Simulation tab** and set up the photon source simulation for flood field to cover all the detector’s active area. (You can also use regular grid but reconstructing from a flood is more robust so stick with flood unless you know what you’re doing). Set number of nodes to at least a few thousand to guarantee the smoothness of the fit. Choose the option of constant number of photons per node and set it high enough to have the peak response of at least a few thousand photoelectrons for all the photosensors.
+First of all you need simulated data to fit. Go to the **Simulation tab** and set up the photon source simulation for flood field to cover the entire active area of the detector (You can also use regular grid but reconstructing from a flood is more robust so stick with flood unless you know what you are doing). Set number of nodes to at least a few thousand to guarantee the smoothness of the fit. Choose the option of constant number of photons per node and set it high enough to have the peak response of at least a few thousand photoelectrons for all the photosensors.
 
-Now click the button **Simulate** and, when the simulation is over, open the **LRF window**. Select **Use True/Scan data**. To keep the things simple, leave all the checkboxes in the main section (above the **Load** and **Save** buttons) unchecked for now. Set **LRF Type** to _Axial_ and number of nodes in **R** to 15. Now click **Make LRFs** button. After the progress bar reaches 100% the LRFs are ready. Easy, isn’t it?
+Now click the button **Simulate** and, when the simulation is over, open the **LRF window**. Select _Use True/Scan data_. To keep the things simple, leave all the checkboxes in the main section (above the **Load** and **Save** buttons) unchecked for now. Set **LRF Type** to _Axial_ and number of nodes in **R** to 15. Now click **Make LRFs** button. After the progress bar reaches 100% the LRFs are ready. Easy, isn’t it?
 
 OK, click the **Show radial** button to examine the result. A separate window opens containing the plot of an LRF vs the distance from the photosensor center in the XY-plane. To see how well it fits the data check the **Data** checkbox below the **Show radial** button. Use the **PM#** spinbox to go through all the photosensors one by one.
 
