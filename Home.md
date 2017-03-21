@@ -6,9 +6,9 @@
 
  * [How-to guides](HowTo)
 
- * [Guide to GUI](GuiWindows)
+ * [GUI guide](GuiWindows)
 
- * [Script mode](ScriptMode)
+ * [Guide to scripting tools](ScriptMode)
 
  * [Frequently used terms and abbreviations](TermDefinitions)
 
