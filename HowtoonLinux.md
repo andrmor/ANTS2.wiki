@@ -59,10 +59,10 @@ linux-g++ || unix {
         LIBS += $$system(root-config --libs)
 ```
 
-Now build ANTS2:<br>
-  + Command-line mode:
+Now build ANTS2<br>
+  + Command-line mode<br>
     Inside ants2 directory do: `qmake`  and then `make`
-  + GUI mode:<br>
+  + GUI mode<br>
     In qtcreator, open Ants2 project file<br>
      Go to menu Build -> Run qmake<br>
      Go to menu Build -> Build all<br>
