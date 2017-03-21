@@ -1,3 +1,6 @@
+Back to [Main page](Home)
+
+----
 
 # Package highlights
 
@@ -22,3 +25,6 @@
    - Iterative algorithms of detector response reconstruction
    - Relative gain evaluation tools
 + Interactive GUI plus extensive scripting tools
+
+----
+Back to [Main page](Home)
