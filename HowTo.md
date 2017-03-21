@@ -5,6 +5,8 @@ Back to [Main page](Home)
 
 * [Compile and configure ANTS2 on Windows](HowtoonWindows)
 
+* [Compile and configure ANTS2 on Linux](HowtoonLinux)
+
 * [Configure optional features of ANTS2](OptionalFeatures)
 
 * [Configure and fit LRFs in the new LRF module](NewLRFHowTo)
