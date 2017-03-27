@@ -28,5 +28,7 @@ Back to [How to guides](HowTo)
 
  If ANTS2 crash on start, check that the system path contains path to ROOT bin folder:<br> e.g., "c:\root\bin;" if c:\root was used as the path.
 
+ If you would like to run ants2.exe standalone, follow the following [guide](HowtorunStandalone).
+
 ----
 Back to [How to guides](HowTo)
