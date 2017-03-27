@@ -10,6 +10,7 @@ Back to [How to guides](HowTo)
  3. Download and install [CERN ROOT](http://root.cern.ch/drupal/content/downloading-root)<br>
     **Important**! Select Root 5 (Root 6 is still not available for Windows), version for Windows, Visual Studio 2013 option, "Release" (do NOT use debug version):<br>
     e.g., _root_v5.34.36.win32.vc12.exe_
+    **Important**! Make sure to add system path to ROOT when asked by the installer! If not added (check that the system path contains, e.g., "c:\root\bin;" if c:\root was used as the path), ANTS2 will not work!
  4. Download [ANTS2 source](https://github.com/andrmor/ANTS2).
 
  5. Configure ants2 project: 
