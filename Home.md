@@ -1,5 +1,7 @@
 # Welcome to ANTS2 wiki
 
+The wiki is under development!
+
 ----
 
  * [Package highlights](Ants2Highlights)
