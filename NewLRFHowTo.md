@@ -50,19 +50,25 @@ This instruction's settings have the following effects:
  * **Sensor group**: Works only with the sensors from the selected reconstruction group.
  * **Composition**: Allows to further limit the selection of the above group.
  * **Stack operation** dictates how the generated layers will stack with the ones generated from previous instructions:
-  * **Append to group**:
-  * **Overwrite group**:
- * **Groupping**:
- * **Lrf Category** and **Lrf Type**:
+   * **Append to group**: The Layer will be appended to the Sensor.
+   * **Overwrite group**: The Sensor will consist only of the new layer.
+ * **Groupping**: If some kind of symmetry is assumed on the detector, it is possible to improve statistics by selecting the proper groupping. THe following symmetries are supported:
+   * One for all
+   * By distance to center of detector
+   * Assume square packing
+   * Assume hexagonal packing 
+ * **Lrf Category** and **Lrf Type**: This is the determining factor of how LRFs are to be fit. See [LRF Types](#lrf-types) for a better description.
+ * The remaining settings that show in this instruction are regarding the chosen Lrf Type.
 
 ## Inherit a set of sensors
+Uses a duplicate of the Sensors of another Recipe. With **Sensor selection** it is possible to filter the desired Sensors.
 
-# LRFs Types
-## Bspline
+# LRF Types
+## Bspline Category
 ANTS2 can use Cardinal [[Bsplines|https://en.wikipedia.org/wiki/B-spline]] of the 3rd degree as LRFs.
 ### Axial(3D)
 ### (Sliced)XY
-## Script
+## Script Category
 ### Polar(+Z)
 ### Cartesian(+Z)
 ## Plugins
