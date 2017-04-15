@@ -37,14 +37,24 @@ Now you can use the newly created LRFs. Just make sure you selected the new modu
 By now you may be wondering what exactly is an **Instruction**, or the **History**, and how they work together. Let us then go through the major concepts of this module:
  * A **Sensor** is a sum of **Layers** associated with a particular photosensor from the geometry.
  * A **Layer** is simply an LRF and a coefficient.
- * A **Recipe** is a set of Instructions used to create the LRFs. With input data (e.g. events) it produces a group of Sensors, a so-called Version. If you are familiar with the [[old LRF module|OldLrfHowto]], a Recipe of a single Instruction is similar to the Make LRF Settings.
+ * A **Recipe** is a set of Instructions used to create the LRFs. With input data (e.g. events) it produces a group of Sensors, a so-called Version. If you are familiar with the [[old LRF module|OldLrfHowto]], a Recipe of a single Instruction of _Fit a Layer of LRFs_ is similar to the Make LRF Settings.
  * An **Instruction** describes how input data is to be interpreted (e.g. fit LRFs) in order to create/manipulate a Sensor group.
  * A Recipe **Version** is a group of Sensors resulting from applying a Recipe on some input data. If you are familiar with the [[old LRF module|OldLrfHowto]] a Version is similar to an Iteration.
  * The **History** contains all **Recipes** and their respective **Versions**. You can use the [History tree](NewLrfWindow#history-tree) to explore these.
 
 # Instruction types
 ## Fit layer of LRFs
-When there is groupping, the LRF's coefficient is the strength of an LRF relative to the LRFs of the other Sensors.
+This instruction uses the event signals and positions of each sensor to fit an LRF, which is then assigned as a new layer to a Sensor. The LRF creation settings dictate how the LRF is fit, and are dependent on the Category and Type of LRF. The resulting layers' gains are always 1.0 except in the case of groupping, where the LRF's coefficient is the strength of an LRF relative to the LRFs of the other Sensors.
+
+This instruction's settings have the following effects:
+ * **Sensor group**: Works only with the sensors from the selected reconstruction group.
+ * **Composition**: Allows to further limit the selection of the above group.
+ * **Stack operation** dictates how the generated layers will stack with the ones generated from previous instructions:
+  * **Append to group**:
+  * **Overwrite group**:
+ * **Groupping**:
+ * **Lrf Category** and **Lrf Type**:
+
 ## Inherit a set of sensors
 
 # LRFs Types
