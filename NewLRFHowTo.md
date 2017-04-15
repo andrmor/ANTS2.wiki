@@ -69,6 +69,24 @@ ANTS2 can use Cardinal [[Bsplines|https://en.wikipedia.org/wiki/B-spline]] of th
 ### Axial(3D)
 ### (Sliced)XY
 ## Script Category
+Types in this category make use of a [[Javascript-like language|https://doc.qt.io/qt-5/qtscript-index.html]] to describe the LRFs. The contents of the script itself are up to the user. However, there are some common rules:
+ * It is mandatory to have an **eval** function: it is the LRF! It must return a number (the light response of the sensor), and it can contain any combination of the following arguments:
+   * **r**: an array containing the event coordinates relative to the LRF.
+   * **R**: an array containing the global event coordinates.
+   * Any other argument will be undefined.
+ * All variables must be declared begining with the keyword *var*.
+ * The function will be fit to some set of data provided by the user. In order to do that, the script defines free parameters which will be fit. Every variable that does not start with a _ (underscore), and is a number or an object which contains an 'init' and/or the 'min' and 'max' members, is considered to be a free parameter.
+ * The fitting procedure is done using ROOT's TProfile* and TF* classes, by filling a TProfile with the events' positions and signals and then using a proxy TF* (which just calls the script's eval function) to fit the TProfile.
+
 ### Polar(+Z)
+For this type, the **r** and **R** parameters contain 1 element: the distance of the respective x and y values. In case of Polar+Z there is a second element, which is z.
+
 ### Cartesian(+Z)
+For this type, the **r** and **R** parameters contain 2 elements which are the respective x and y values. In case of Cartesian+Z there is a third element, which is z.
+
+For Cartesian+Z there are also two extra special variables:
+ * **_ants2_nbinsz**: Fitting a 3D function might take much more time than what is desired. In order to attenuate the issue, this variable indicates the number of z bins in the TProfile3D. Values higher than 263 are *known to crash ROOT* (and consequently ANTS2) on some systems, regardless of available memory. Default: 100.
+ * **_ants2_use_fitter**: It is also possible to fit the LRF using *ROOT::Fit::BinData* and *ROOT::Fit::Fitter* classes. Setting this variable to true will do that. Default: false.
+
 ## Plugins
+Other categories may be available with the use of plugins. Those are not in the scope of this page.
