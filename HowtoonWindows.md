@@ -3,12 +3,13 @@ Back to [How to guides](HowTo)
 ----
 # How to compile and configure ANTS2 on Windows
 
- 1. Download and install MSVC2013 32bit (it is the latest version supported by Cern ROOT).
+ 1. Download and install MSVC2013 32bit (it is the latest version supported by CERN ROOT).
     "Express" and "Community" versions are free.
     [Online installer](http://coimbra.lip.pt/ants/bin/en_visual_studio_express_2013_for_windows_desktop_with_update_4_x86_web_installer_5920577.exe) can be downloaded from the ANTS2 page.
  2. Download and install [Qt package](https://www.qt.io/download-open-source/#section-2)<br>
     **Important**! Select Windows 32-bit version (required by CERN ROOT) for the MSVC compiler:<br>
-    e.g., _Qt 5.8.0 for Windows 32-bit (VS 2013, 947 MB)_
+    e.g., _Qt 5.8.0 for Windows 32-bit (VS 2013, 947 MB)_<br>
+    If online installer is used, selected only the latest version of Qt which supports MSVC2013 32bit. For this version check to check-boxes: "msvc2013 32-bit" and "Qt Script".
  3. Download and install [CERN ROOT](http://root.cern.ch/drupal/content/downloading-root)<br>
     **Important**! Select Root 5 (Root 6 is still not available for Windows), version for Windows, Visual Studio 2013 option, "Release" (do NOT use debug version):<br>
     e.g., _root_v5.34.36.win32.vc12.exe_<br>
