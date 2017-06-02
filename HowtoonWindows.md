@@ -9,8 +9,8 @@ Back to [How to guides](HowTo)
  2. Download and install [Qt package](https://www.qt.io/download-open-source/#section-2)<br>
     **Important**! Select Windows 32-bit version (required by CERN ROOT) for the MSVC compiler:<br>
     e.g., _Qt 5.8.0 for Windows 32-bit (VS 2013, 947 MB)_<br>
-    If online installer is used, selected only the latest version of Qt which supports MSVC2013 32bit. For this version check to check-boxes: "msvc2013 32-bit" and "Qt Script".
- 3. Download and install [CERN ROOT](http://root.cern.ch/drupal/content/downloading-root)<br>
+    If online installer is used, selected only the latest version of Qt which supports MSVC2013 32bit (e.g. 5.8): for this version check two checkboxes: "msvc2013 32-bit" and "Qt Script".
+ 3. Download and install [CERN ROOT](https://root.cern.ch/releases)<br>
     **Important**! Select Root 5 (Root 6 is still not available for Windows), version for Windows, Visual Studio 2013 option, "Release" (do NOT use debug version):<br>
     e.g., _root_v5.34.36.win32.vc12.exe_<br>
     **Important**! Add ROOT to system path when asked by the installer! 
