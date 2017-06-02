@@ -11,9 +11,9 @@ Back to [How to guides](HowTo)
     e.g., _Qt 5.8.0 for Windows 32-bit (VS 2013, 947 MB)_<br>
     If online installer is used, selected only the latest version of Qt which supports MSVC2013 32bit (e.g. 5.8): for this version check two checkboxes: "msvc2013 32-bit" and "Qt Script".
  3. Download and install [CERN ROOT](https://root.cern.ch/releases)<br>
-    **Important**! Select Root 5 (Root 6 is still not available for Windows), version for Windows, Visual Studio 2013 option, "Release" (do NOT use debug version):<br>
+    **Important**! Select Root 5 (Root 6 is still not available for Windows) latest version (warning: disreguard 5.99 versions - typo in the version number). Select version for Windows, Visual Studio 2013 option, "Release" (do NOT use debug version):<br>
     e.g., _root_v5.34.36.win32.vc12.exe_<br>
-    **Important**! Add ROOT to system path when asked by the installer! 
+    **Important**! Add ROOT to system path when asked by the installer! If installer complains, check that C:\root\bin has been added to the system path.
  4. Download [ANTS2 source](https://github.com/andrmor/ANTS2).
 
  5. Configure ants2 project: 
