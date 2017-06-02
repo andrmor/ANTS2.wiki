@@ -4,14 +4,15 @@ Back to [How to guides](HowTo)
 # How to compile and configure ANTS2 on Windows
 
  1. Download and install MSVC2013 32bit (it is the latest version supported by CERN ROOT).
-    "Express" and "Community" versions are free.
+    "Express" and "Community" versions are free.<br>
     [Online installer](http://coimbra.lip.pt/ants/bin/en_visual_studio_express_2013_for_windows_desktop_with_update_4_x86_web_installer_5920577.exe) can be downloaded from the ANTS2 page.
  2. Download and install [Qt package](https://www.qt.io/download-open-source/#section-2)<br>
     **Important**! Select Windows 32-bit version (required by CERN ROOT) for the MSVC compiler:<br>
     e.g., _Qt 5.8.0 for Windows 32-bit (VC 2013, 947 MB)_<br>
     _New!_ Recently, Qt page was changed, now a common online installer is provided for all versions (e.g. "Qt 5.9.0 for Windows (2.3 GB)"). Download and run it; when asked, selected only the latest version of Qt which supports MSVC2013 32bit (e.g. 5.8): for this version check only two checkboxes: "msvc2013 32-bit" and "Qt Script".
  3. Download and install [CERN ROOT](https://root.cern.ch/releases)<br>
-    **Important**! Select Root 5 (Root 6 is still not available for Windows) latest version (warning: disreguard 5.99 versions - typo in the version number). Select version for Windows, Visual Studio 2013 option, "Release" (do NOT use debug version):<br>
+    **Important**! Select Root 5 (Root 6 is still not available for Windows) latest version (warning: disreguard 5.99 versions - typo in the version number).<br>
+    Select version for Windows, Visual Studio 2013 option, "Release" (do NOT use debug version):<br>
     e.g., _root_v5.34.36.win32.vc12.exe_<br>
     **Important**! Add ROOT to system path when asked by the installer! If installer complains, check that C:\root\bin has been added to the system path.
  4. Download [ANTS2 source](https://github.com/andrmor/ANTS2).
