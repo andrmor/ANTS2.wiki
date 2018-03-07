@@ -19,7 +19,7 @@ First update your system.
 ### Install ROOT
 * Download ROOT 6.12.06 binary for Ubuntu 16 gcc5.4 from [this page](https://root.cern.ch/content/release-61206) or from [direct link](https://root.cern.ch/download/root_v6.12.06.Linux-ubuntu16-x86_64-gcc5.4.tar.gz)
 * Unpack it to /opt/root
-* add line ```. /opt/root/bin/thisroot.sh``` to ~/.profile
+* add line `. /opt/root/bin/thisroot.sh` to ~/.profile
 * restart desktop environment (log out and log back in)
 ### Install CUDA (optional)
 * download Debian package for [CUDA network installer](http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64/cuda-repo-ubuntu1604_9.1.85-1_amd64.deb)
@@ -36,7 +36,7 @@ sudo apt-get purge nvidia-*
 sudo apt-get autoremove
 sudo apt-get install cuda
 ```
-* add line ```PATH="/usr/local/cuda-9.1/bin:$PATH"``` to ~/.profile
+* add line `PATH="/usr/local/cuda-9.1/bin:$PATH"` to ~/.profile
 * restart desktop environment (log out and log back in)
 ### Install Eigen3
 ```
@@ -50,5 +50,27 @@ git clone -b Andr-dev https://github.com/andrmor/ANTS2.git
 * Start Qt Creator, click "Open Project" button and navigate to ants2.pro file
 * At the top on ants2.pro, under #Optional libraries uncomment eigen3 and, optionally, CUDA
 * Run qmake and then build all
+
+## Recap
+The following script contains all the commands necessary to prepare Ubuntu 16.04 for compiling ANTS2 from source. Logout/login is required in the end to update environment  
+```
+#Qt 5.10.1
+wget http://download.qt.io/official_releases/qt/5.10/5.10.1/qt-opensource-linux-x64-5.10.1.run
+chmod +x qt-opensource-linux-x64-5.10.1.run
+sudo ./qt-opensource-linux-x64-5.10.1.run
+#ROOT 6.12.06
+wget https://root.cern.ch/download/root_v6.12.06.Linux-ubuntu16-x86_64-gcc5.4.tar.gz
+sudo tar -xzf root_v6.12.06.Linux-ubuntu16-x86_64-gcc5.4.tar.gz -C /opt
+echo ". /opt/root/bin/thisroot.sh" >> ~/.profile
+# CUDA 9.1.85 (optional)
+wget http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64/cuda-repo-ubuntu1604_9.1.85-1_amd64.deb
+sudo dpkg -i cuda-repo-ubuntu1604_9.1.85-1_amd64.deb
+sudo apt-key adv --fetch-keys http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64/7fa2af80.pub
+sudo apt-get update
+sudo apt-get install cuda
+echo "PATH=\"/usr/local/cuda-9.1/bin:\$PATH\"" >> ~/.profile
+# Libraries
+sudo apt-get install libeigen3-dev
+```
 
 
