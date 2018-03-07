@@ -19,11 +19,11 @@ First update your system.
 ### Install ROOT
 * Download ROOT 6.12.06 binary for Ubuntu 16 gcc5.4 from [this page](https://root.cern.ch/content/release-61206) or from [direct link](https://root.cern.ch/download/root_v6.12.06.Linux-ubuntu16-x86_64-gcc5.4.tar.gz)
 * Unpack it to /opt/root
-* add line `. /opt/root/bin/thisroot.sh` to ~/.profile
-* restart desktop environment (log out and log back in)
+* Add line `. /opt/root/bin/thisroot.sh` to ~/.profile
+* Restart desktop environment (log out and log back in)
 ### Install CUDA (optional)
-* download Debian package for [CUDA network installer](http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64/cuda-repo-ubuntu1604_9.1.85-1_amd64.deb)
-* run in terminal
+* Download Debian package for [CUDA network installer](http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64/cuda-repo-ubuntu1604_9.1.85-1_amd64.deb)
+* Run in a terminal:
 ```
 sudo dpkg -i cuda-repo-ubuntu1604_9.1.85-1_amd64.deb
 sudo apt-key adv --fetch-keys http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64/7fa2af80.pub
@@ -36,8 +36,8 @@ sudo apt-get purge nvidia-*
 sudo apt-get autoremove
 sudo apt-get install cuda
 ```
-* add line `PATH="/usr/local/cuda-9.1/bin:$PATH"` to ~/.profile
-* restart desktop environment (log out and log back in)
+* Add line `PATH="/usr/local/cuda-9.1/bin:$PATH"` to ~/.profile
+* Restart desktop environment (log out and log back in)
 ### Install Eigen3
 ```
 sudo apt-get install libeigen3-dev
