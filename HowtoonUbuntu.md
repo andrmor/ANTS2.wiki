@@ -1,20 +1,54 @@
 Due to variety of Linux configurations, it is difficult to provide a single recipe that "just works". The better strategy might be to focus on several configurations based on most popular distributions. Here I will start from building working configuration on fresh install of Ubuntu 16.04 LTS (Xenial Xerus), however this also must work for other Ubuntu 16.04-based distros, for example, Linux Mint 18.3
 
-Configuration:
+## Configuration
 * Ubuntu 16.04 LTS x86-64 (64-bit)
 * Qt 5.10.1
 * ROOT 6.12.06
 * ANTS2 from development branch
 * Optional: CUDA 9.1.85
 
-Walkthrough:
-* Update your system.
+## Walkthrough
+First update your system.
+### Install Qt
 * Download Qt 5.10.1 for Linux 64-bit offline installer from the [Qt Offline Installers page](https://www1.qt.io/offline-installers) or from this [direct link](http://download.qt.io/official_releases/qt/5.10/5.10.1/qt-opensource-linux-x64-5.10.1.run) 
-* Give it executable permissions and run as root. It asks for login, but it is optional and can be bypassed with "Skip" button. Accept default installation folder. Select the components according to the figure below:
+* Give it executable permissions with chmod +x and run as root. It asks for login, but it is optional and can be bypassed with "Skip" button. 
+* Accept default installation folder. 
+* Select the components according to the figure below:
 [[img/Qt_5.10.1_Components.png|alt=Check "Desktop gcc 64-bit", "Qt Charts", "QtData Visualization", "Qt Virtual Keyboard", "Qt Web Engine", "Qt Script (Deprecated)" and "Tools"]]
 * Accept licence agreement and proceed with installation
+### Install ROOT
 * Download ROOT 6.12.06 binary for Ubuntu 16 gcc5.4 from [this page](https://root.cern.ch/content/release-61206) or from [direct link](https://root.cern.ch/download/root_v6.12.06.Linux-ubuntu16-x86_64-gcc5.4.tar.gz)
 * Unpack it to /opt/root
-* add line . /opt/root/bin/thisroot.sh to ~/.profile
+* add line ```. /opt/root/bin/thisroot.sh``` to ~/.profile
 * restart desktop environment (log out and log back in)
+### Install CUDA (optional)
+* download Debian package for [CUDA network installer](http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64/cuda-repo-ubuntu1604_9.1.85-1_amd64.deb)
+* run in terminal
+```
+sudo dpkg -i cuda-repo-ubuntu1604_9.1.85-1_amd64.deb
+sudo apt-key adv --fetch-keys http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64/7fa2af80.pub
+sudo apt-get update
+sudo apt-get install cuda
+```
+_Troubleshooting tip_: if the last command fails it's most probably because NVIDIA drivers are already installed on your system. Clean them up and try again:
+```
+sudo apt-get purge nvidia-*
+sudo apt-get autoremove
+sudo apt-get install cuda
+```
+* add line ```PATH="/usr/local/cuda-9.1/bin:$PATH"``` to ~/.profile
+* restart desktop environment (log out and log back in)
+### Install Eigen3
+```
+sudo apt-get install libeigen3-dev
+```
+### Install ANTS2
+* Clone development branch
+```
+git clone -b Andr-dev https://github.com/andrmor/ANTS2.git
+```
+* Start Qt Creator, click "Open Project" button and navigate to ants2.pro file
+* At the top on ants2.pro, under #Optional libraries uncomment eigen3 and, optionally, CUDA
+* Run qmake and then build all
+
 
