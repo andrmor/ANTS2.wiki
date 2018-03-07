@@ -9,6 +9,6 @@ Configuration:
 
 Walkthrough:
 * Update your system.
-* Download Qt 5.10.1 for Linux 64-bit offline installer from https://www1.qt.io/offline-installers/ (or use direct link http://download.qt.io/official_releases/qt/5.10/5.10.1/qt-opensource-linux-x64-5.10.1.run) 
+* Download Qt 5.10.1 for Linux 64-bit offline installer from the [Qt Offline Installers page](https://www1.qt.io/offline-installers) or from this [direct link](http://download.qt.io/official_releases/qt/5.10/5.10.1/qt-opensource-linux-x64-5.10.1.run) 
 * Give it executable permissions and run as root. It asks for login, but it is optional and can be bypassed with "Skip" button. Accept default installation folder. Select the components according to the figure below.
 
