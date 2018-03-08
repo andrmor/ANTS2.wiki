@@ -51,7 +51,7 @@ sudo apt-get install libeigen3-dev
 ```
 git clone -b Dev https://github.com/andrmor/ANTS2.git
 ```
-&nbsp; or the master branch (older but more stable):
+&nbsp;&nbsp;&nbsp; or the master branch (older but more stable):
 ```
 git clone -b master https://github.com/andrmor/ANTS2.git
 ```
