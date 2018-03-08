@@ -47,9 +47,11 @@ sudo apt-get install cuda
 sudo apt-get install libeigen3-dev
 ```
 ### Install ANTS2
-* Clone development branch
+* Clone master or development branch
 ```
-git clone -b Andr-dev https://github.com/andrmor/ANTS2.git
+git clone -b master https://github.com/andrmor/ANTS2.git
+or
+git clone -b Dev https://github.com/andrmor/ANTS2.git
 ```
 * Start Qt Creator, click "Open Project" button and navigate to ants2.pro file
 * At the top on ants2.pro, under #Optional libraries uncomment eigen3 and, optionally, CUDA
