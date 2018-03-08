@@ -47,7 +47,7 @@ sudo apt-get install cuda
 sudo apt-get install libeigen3-dev
 ```
 ### Install ANTS2
-* Clone the development branch (more recent, less stable)
+* Clone the development branch (more recent, less stable):
 ```
 git clone -b Dev https://github.com/andrmor/ANTS2.git
 ```
