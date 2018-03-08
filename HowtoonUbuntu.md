@@ -1,3 +1,7 @@
+Back to [How to guides](HowTo)
+
+----
+
 Due to variety of Linux configurations, it is difficult to provide a single recipe that "just works". The better strategy might be to focus on several configurations based on most popular distributions. Here I will start from building working configuration on fresh install of Ubuntu 16.04 LTS (Xenial Xerus), however this also must work for other Ubuntu 16.04-based distros, for example, Linux Mint 18.3
 
 ## Configuration
@@ -74,3 +78,5 @@ sudo apt-get install libeigen3-dev
 ```
 
 
+----
+Back to [How to guides](HowTo)
