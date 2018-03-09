@@ -29,7 +29,9 @@ Back to [How to guides](HowTo)
         LIBS += -Lc:/root/lib/
 ```
 
+
     * In the beginning of the anst2.pro file there is a selector to enable optional features:
+
 
 ```
 #--------------ANTS2--------------
@@ -44,7 +46,7 @@ ANTS2_MINOR = 5
 #CONFIG += ants2_RootServer  #enable cern CERN ROOT html server
 ```
 
- If you have not installed any of the optional packages, check that all these CONFIG lines are commented (start with "#"). For the guide on how to install these optional features, see [guide](OptionalFeatures).
+ If you have not installed any of the optional packages, check that all these CONFIG lines are commented (start with "#"). For the guide on how to install these optional features, see [this page](OptionalFeatures).
 
  6. To run ANTS2, click “Run” in the “Build” tab of the main menu (or press Ctrl+R)
 
