@@ -16,7 +16,7 @@ Back to [How to guides](HowTo)
     e.g., _root_v5.34.36.win32.vc12.exe_<br>
     We recommend to install root in C:\root - in this case you do not need to change the path to root in ants2.pro project file.
     **Important**! Add ROOT to system path when asked by the installer! If installer complains, check that C:\root\bin has been added to the system path.
- 4. Download [ANTS2 source](https://github.com/andrmor/ANTS2).
+ 4. Download [ANTS2 source](https://github.com/andrmor/ANTS2). Use "master" branch for a stable version, or "Dev" branch for more recent but potentially less stable version.
 
  5. Configure ants2 project: 
     * Open ants2.pro in QtCreator (installed automatically with Qt package)
@@ -28,6 +28,20 @@ Back to [How to guides](HowTo)
         INCLUDEPATH += c:/root/include
         LIBS += -Lc:/root/lib/
 ```
+    * In the beginning of the anst2.pro file there is a selector of optional features:
+```
+#--------------ANTS2--------------
+ANTS2_MAJOR = 4
+ANTS2_MINOR = 5
+
+#Optional libraries
+#CONFIG += ants2_cuda        #enable CUDA support - need NVIDIA GPU and drivers (CUDA toolkit) installed!
+#CONFIG += ants2_flann       #enable FLANN (fast neighbour search) library
+#CONFIG += ants2_fann        #enables FANN (fast neural network) library
+#CONFIG += ants2_eigen3      #use Eigen3 library instead of ROOT for linear algebra
+#CONFIG += ants2_RootServer  #enable cern CERN ROOT html server
+```
+ If you have not installed any of the optional packages, check that all these CONFIG lines are commented (start with "#"). For the guide on how to install these optional features, see 
 
  6. To run ANTS2, click “Run” in the “Build” tab of the main menu (or press Ctrl+R)
 
