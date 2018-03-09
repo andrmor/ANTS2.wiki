@@ -14,6 +14,7 @@ Back to [How to guides](HowTo)
     **Important**! Select Root 5 (Root 6 is still not available for Windows) latest version (warning: disreguard 5.99 versions - typo in the version number).<br>
     Select version for Windows, Visual Studio 2013 option, "Release" (do NOT use debug version):<br>
     e.g., _root_v5.34.36.win32.vc12.exe_<br>
+    We recommend to select path to root as C:\root - in this case you do not need to change the path to root in ants2.pro project file.
     **Important**! Add ROOT to system path when asked by the installer! If installer complains, check that C:\root\bin has been added to the system path.
  4. Download [ANTS2 source](https://github.com/andrmor/ANTS2).
 
