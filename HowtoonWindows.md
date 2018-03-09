@@ -19,34 +19,39 @@ Back to [How to guides](HowTo)
  4. Download [ANTS2 source](https://github.com/andrmor/ANTS2). Use "master" branch for a stable version, or "Dev" branch for more recent but potentially less stable version.
 
  5. Configure ants2 project: 
-    * Open ants2.pro in QtCreator (installed automatically with Qt package)
-    * Check that the path to Root is correct:
-
+    Open ants2.pro in QtCreator (installed automatically with Qt package) and check that the path to Root is correct (note: Qt uses unix slashes in the path):
 ```
     #---CERN ROOT---
     win32 {
         INCLUDEPATH += c:/root/include
         LIBS += -Lc:/root/lib/
 ```
-
-
-    * In the beginning of the anst2.pro file there is a selector to enable optional features:
-
-
+In the beginning of the anst2.pro file there is a selector to enable optional features:
 ```
 #--------------ANTS2--------------
 ANTS2_MAJOR = 4
 ANTS2_MINOR = 5
 
 #Optional libraries
-#CONFIG += ants2_cuda        #enable CUDA support - need NVIDIA GPU and drivers (CUDA toolkit) installed!
+#CONFIG += ants2_cuda        #enable CUDA support - need NVIDIA GPU and drivers
 #CONFIG += ants2_flann       #enable FLANN (fast neighbour search) library
 #CONFIG += ants2_fann        #enables FANN (fast neural network) library
 #CONFIG += ants2_eigen3      #use Eigen3 library instead of ROOT for linear algebra
 #CONFIG += ants2_RootServer  #enable cern CERN ROOT html server
 ```
-
  If you have not installed any of the optional packages, check that all these CONFIG lines are commented (start with "#"). For the guide on how to install these optional features, see [this page](OptionalFeatures).
+
+ If you have downloaded Dev branch, check that optimization is on (ant2.pro line number ~600):
+```
+#---Optimization of compilation---
+win32 {
+  #uncomment the next two lines to disable optimization during compilation. It will drastically shorten
+  #compilation time, but there are performance losses, especially strong for LRF computation
+  #QMAKE_CXXFLAGS_RELEASE -= -O2
+  #QMAKE_CXXFLAGS_RELEASE *= -Od
+}
+```
+make sure that these two lines starting with QMAKE are commented away (start with "#" symbol).
 
  6. To run ANTS2, click “Run” in the “Build” tab of the main menu (or press Ctrl+R)
 
