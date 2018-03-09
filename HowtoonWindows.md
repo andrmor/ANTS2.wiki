@@ -28,7 +28,9 @@ Back to [How to guides](HowTo)
         INCLUDEPATH += c:/root/include
         LIBS += -Lc:/root/lib/
 ```
-    * In the beginning of the anst2.pro file there is a selector of optional features:
+
+    * In the beginning of the anst2.pro file there is a selector to enable optional features:
+
 ```
 #--------------ANTS2--------------
 ANTS2_MAJOR = 4
@@ -41,7 +43,8 @@ ANTS2_MINOR = 5
 #CONFIG += ants2_eigen3      #use Eigen3 library instead of ROOT for linear algebra
 #CONFIG += ants2_RootServer  #enable cern CERN ROOT html server
 ```
- If you have not installed any of the optional packages, check that all these CONFIG lines are commented (start with "#"). For the guide on how to install these optional features, see 
+
+ If you have not installed any of the optional packages, check that all these CONFIG lines are commented (start with "#"). For the guide on how to install these optional features, see [guide](OptionalFeatures).
 
  6. To run ANTS2, click “Run” in the “Build” tab of the main menu (or press Ctrl+R)
 
