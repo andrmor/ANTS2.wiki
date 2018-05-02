@@ -7,7 +7,7 @@ Back to [Installation guides](Ants2Install)
   + Create a directory and unzip there files from the NeutronCrossSections.zip file (root of the ANTS2 source)
   + In GUI, open **Material inspector window** and click on **Options** button (bottom-right corner)
   + In _Path to cross-section files_ indicate the directory you created
-  + Check Automatically look for neutron cross-section files
+  + Check _Automatically look for neutron cross-section files_
   + In _Elastic scattering file name structure_ three text fields put, respectively:
     + "elastic", "", and ".txt"     (without quotation symbols!)  
   + In _Absorption file name structure_ three fields fields put:
