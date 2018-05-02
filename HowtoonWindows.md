@@ -1,4 +1,4 @@
-Back to [How to guides](HowTo)
+Back to [Installation guides](Ants2Install)
 
 ----
 # How to compile and configure ANTS2 on Windows
@@ -60,4 +60,4 @@ make sure that these two lines starting with QMAKE are commented away (start wit
  If you would like to run ants2.exe standalone (not from QtCreator), follow the following [guide](HowtorunStandalone).
 
 ----
-Back to [How to guides](HowTo)
+Back to [Installation guides](Ants2Install)
