@@ -8,10 +8,11 @@ Back to [Installation guides](Ants2Install)
   + In GUI, open **Material inspector window** and click on **Options** button (bottom-right corner)
   + In _Path to cross-section files_ indicate the directory you created
   + Check Automatically look for neutron cross-section files
-  + In _Elastic scattering file name structure_ fields put:
-    + "elastic"    ""     ".txt"     (without quotation symbols!)  
-  + In _Absorption file name structure_ fields put:
-    + "non"    ""     ".txt"     (without quotation symbols!)
+  + In _Elastic scattering file name structure_ three text fields put, respectively:
+    + "elastic", "", and ".txt"     (without quotation symbols!)  
+  + In _Absorption file name structure_ three fields fields put:
+    + "non", "", ".txt"     (without quotation symbols!)
+  + Check that the cross-section unit selector is set to "eV-barns"
 
 ## Event reconstruction using graphics card
   If your computer is equipped with an Nvidia GPU card (must be CUDA-capable), it is possible to configure ANTS2 to run statistical event reconstruction on GPU:
