@@ -3,6 +3,16 @@ Back to [Installation guides](Ants2Install)
 ----
 # How to configure optional features of ANTS2
 
+## Neutron cross-section data
+  + Create a directory and unzip there files from the NeutronCrossSections.zip file (root of the ANTS2 source)
+  + In GUI, open **Material inspector window** and click on **Options** button (bottom-right corner)
+  + In _Path to cross-section files_ indicate the directory you created
+  + Check Automatically look for neutron cross-section files
+  + In _Elastic scattering file name structure_ fields put:
+    + "elastic"    ""     ".txt"     (without quotation symbols!)  
+  + In _Absorption file name structure_ fields put:
+    + "non"    ""     ".txt"     (without quotation symbols!)
+
 ## Event reconstruction using graphics card
   If your computer is equipped with an Nvidia GPU card (must be CUDA-capable), it is possible to configure ANTS2 to run statistical event reconstruction on GPU:
  + Download and install the [CUDA toolkit](https://developer.nvidia.com/cuda-downloads).<br>
