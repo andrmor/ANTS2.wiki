@@ -6,7 +6,7 @@ The wiki is under development!
 
  * [Package highlights](Ants2Highlights)
 
- * [Installation / configuration guides] (Ants2Install)
+ * [Installation / configuration guides](Ants2Install)
 
  * [How-to guides](HowTo)
 
