@@ -14,6 +14,9 @@ Back to [Installation guides](Ants2Install)
     + "non", "", ".txt"     (without quotation symbols!)
   + Check that the cross-section unit selector is set to "eV-barns"
 
+  Note: all cross-section files were generated using this [online tool](https://www-nds.iaea.org/exfor/endf.htm). Each 
+  extracted cross-section file has a header with the reaction/database.
+
 ## Event reconstruction using graphics card
   If your computer is equipped with an Nvidia GPU card (must be CUDA-capable), it is possible to configure ANTS2 to run statistical event reconstruction on GPU:
  + Download and install the [CUDA toolkit](https://developer.nvidia.com/cuda-downloads).<br>
