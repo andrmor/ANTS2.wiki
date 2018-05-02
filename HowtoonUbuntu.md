@@ -1,4 +1,4 @@
-Back to [How to guides](HowTo)
+Back to [Installation guides](Ants2Install)
 
 ----
 
@@ -87,4 +87,4 @@ sudo apt-get install libeigen3-dev
 
 
 ----
-Back to [How to guides](HowTo)
+Back to [Installation guides](Ants2Install)
