@@ -1,4 +1,4 @@
-Back to [How to](HowTo)
+Back to [Installation guides](Ants2Install)
 
 ----
 # How to configure optional features of ANTS2
@@ -93,4 +93,4 @@ ants2_fann {
 
 
 ----
-Back to [How to](HowTo)
+Back to [Installation guides](Ants2Install)
