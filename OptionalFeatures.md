@@ -9,9 +9,9 @@ Back to [Installation guides](Ants2Install)
   + In _Path to cross-section files_ indicate the directory you created
   + Check _Automatically look for neutron cross-section files_
   + In _Elastic scattering file name structure_ three text fields put, respectively:
-    + "elastic", "", and ".txt"     (without quotation symbols!)  
+    "elastic", "", and ".txt"     (without quotation symbols!)  
   + In _Absorption file name structure_ three fields fields put:
-    + "non", "", ".txt"     (without quotation symbols!)
+    "non", "", ".txt"     (without quotation symbols!)
   + Check that the cross-section unit selector is set to "eV-barns"
 
   Note: all cross-section files in this bundle were generated using this [online tool](https://www-nds.iaea.org/exfor/endf.htm) provided by Nuclear Data Services of IAEA. Each extracted cross-section file has a header with the reaction/database information.
