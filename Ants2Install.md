@@ -7,6 +7,8 @@ Back to [Main page](Home)
 
 * [Install ANTS2 on Ubuntu 16.04](HowtoonUbuntu)
 
+* [Install ANTS2 on Ubuntu 18.04](InstallOnUbuntu18)
+
 * [Configure optional features of ANTS2](OptionalFeatures)
 
 ----

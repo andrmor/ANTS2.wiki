@@ -2,7 +2,7 @@ Back to [Installation guides](Ants2Install)
 
 ----
 
-Installation of ANTS2 on Ubuntu 18.04 (Bionic Beaver) proved to be a fairly straightforward process. The dependencies are either can be installed from repositories (Qt, Eigen3, FLANN, FANN, QtPython) or as a binary from a single tarball (ROOT). The following instructions should also work for other distros based on 18.04, including Mint 19
+Installation of ANTS2 on Ubuntu 18.04 (Bionic Beaver) is a fairly straightforward process. The dependencies are either installed from repositories (Qt, Eigen3, FLANN, FANN, QtPython) or by unpacking from a single tarball (ROOT). The following instructions should also work for other distros based on 18.04, including Mint 19
 
 ## Configuration
 ### Base system
@@ -15,6 +15,8 @@ Installation of ANTS2 on Ubuntu 18.04 (Bionic Beaver) proved to be a fairly stra
  * FLANN (kNN reconstruction and filtering)
  * FANN (Neural networks)
  * QtPython (Python 3 scripying)
+
+### Coming soon 
  * CUDA
  * NCrystal (neutron simulation package)
 
@@ -59,6 +61,7 @@ Now configure and compile ANTS2. From the same folder where you run `git clone` 
 cd ANTS2
 mkdir build
 cd build
+make clean
 qmake ../src/ants2.pro
 make 
 ```
@@ -68,6 +71,19 @@ To function correctly, ANTS2 should be started from its build folder created in 
 ```
 cd <build folder>
 ./ants2
+```
+
+## Installing optional packages
+```
+sudo apt install libflann-dev # FLANN
+sudo apt install libfann-dev liblz4-dev # FANN
+sudo apt install python3-dev libpythonqt-qt5-python3-dev # Python scripting
+```
+Now from the ANTS2 build folder
+```
+make clean
+qmake "CONFIG += ants2_docker" ../src/ants2.pro
+make
 ```
 
 ----
