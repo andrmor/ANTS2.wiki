@@ -4,7 +4,7 @@ The wiki is under development!
 
 ----
 
- * [Package highlights](Ants2Highlights)
+ * [Toolkit highlights](Ants2Highlights)
 
  * [Installation / configuration guides](Ants2Install)
 
