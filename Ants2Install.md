@@ -7,6 +7,8 @@ Back to [Main page](Home)
 
 * [Install ANTS2 on Ubuntu 18.04](InstallOnUbuntu18)
 
+* [Running ANTS2 in a Docker container](Running-ANTS2-in-a-docker-container)
+
 * [Configure optional features of ANTS2](OptionalFeatures)
 
 * [Compile and configure ANTS2 on Windows (Deprecated)](HowtoonWindows)
