@@ -2,8 +2,9 @@ This mini-HOWTO describes how to have ANTS2 running on your computer inside a Do
 
 Start by creating folders on your computer to be shared with the ANTS2 container: 
 * `config` to retain ANTS2 configuration between the sessions 
-* `data` to exchange the data between the container and the host system. This folder will be mapped to `/data` in the container
-For example, for Linux and MacOS:
+* `data` to exchange the data between the container and the host system. This folder will be mapped to `/data` in the container.
+
+For example, you can use the following snippet on Linux or MacOS:
 ```
 mkdir $HOME/ants2
 mkdir $HOME/ants2/config
