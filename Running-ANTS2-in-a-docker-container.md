@@ -6,7 +6,7 @@ Start by creating two folders on your computer to be shared with the ANTS2 conta
 
 The following procedure depends on the host OS and on the way how the ANTS2 GUI is accessed from the host system.
 
-### Linux, X11
+### Linux: X11
 Run in a terminal:
 `docker run -it -v $HOME/config:/ants_config -v $HOME/data:/data -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix -e UID=$(id -u) -e GID=$(id -g) -e USER=$USER vovasolo/ants2-x11`
 Or, to use a container with an integrated Geant4 back-end (larger download):
@@ -16,8 +16,16 @@ Once created, a container can be re-used:
 * Find the "CONTAINER ID" with the following command: `docker ps -a`
 * Start the container (cont_id is the "CONTAINER ID", e.g. 71ea16b14cbb): `docker start cont_id`
 
-### Windows, X11
+### Windows: X11
+* Install a program to run X-window server on Windows, e.g. MobaXterm (https://mobaxterm.mobatek.net)
+* Find out DISPLAY address assigned in this program, e.g. in MobaXterm: click "Start local terminal" and the output will show the assigned DISPLAY: "Your DISPLAY is set to 192.168.1.5:0.0"
+* Modify the DISPLAY address in the lines below!
 
+To run ANTS2:
+`docker run -it -e DISPLAY=192.168.1.5:0.0 -v /tmp/.X11-unix:/tmp/.X11-unix -v ants_config:/ants_config -v work:/work -e UID=1000 -e GID=1000 -e USER="antsman" vovasolo/ants2-x11`
+
+To run ANTS2 with Geant4 back-end:
+`docker run -it -e DISPLAY=192.168.1.5:0.0 -v /tmp/.X11-unix:/tmp/.X11-unix -v ants_config:/ants_config -v work:/work -e UID=1000 -e GID=1000 -e USER="antsman" vovasolo/a2g4x11`
 
 ### Linux, Windows and MacOS: noVNC in a web browser
 1. start the container with the following command: `docker run -it -p 6901:6901 -v /home/antman/ants2/data:/data -v /home/antman/ants2/config:/headless/.config/ants2 vovasolo/ants2-novnc bash` The first time you run this, the image gets downloaded from Docker Hub and unpacked, so it takes a few minutes before it actually runs. The next time the container starts in a few seconds.
