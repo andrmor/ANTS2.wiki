@@ -21,7 +21,7 @@ Or, to use a container with an integrated Geant4 back-end (larger download):
 
 Once created, a container can be re-used:
 * Find the "CONTAINER ID" with the following command: `docker ps -a`
-* Start the container (cont_id is the "CONTAINER ID", e.g. 71ea16b14cbb): `docker start cont_id`
+* Start the container (`<cont_id>` is the "CONTAINER ID", e.g. 71ea16b14cbb): `docker start <cont_id>`
 
 ### Windows: X11
 * Install a program to run X-window server on Windows, e.g. MobaXterm (https://mobaxterm.mobatek.net)
