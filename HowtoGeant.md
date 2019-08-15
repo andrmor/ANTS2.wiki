@@ -19,15 +19,20 @@ On Mainwindow -> "Simulation" tab -> "Particle + photons" tab press "Show / hide
     * Modify / add additional Geant4 command which will be activated before Geant4 simulation will start
     * Select sensitive volumes: energy deposition in these volumes will be collected and send back to ANTS2 for generation of optical photons. One can introduce directly the volume names or wildcards (e.g. Scint* will add to sensitive volumes all volumes with names starting with "Scint"). Multiple volumes can be added: use one volume/wildcard per line.
     * Maximum step can be defined for volumes (volume name / wildcard per line, e.g. Scint* 0.1 signifies that in all volumes with names starting with "Scint" the maximum step length will be set to 0.1 mm)
-4. "Cluster merge radius" used only to store "true positions" of events - the events situated closer than this distance will be grouped in clusters. Does not affect photon generation!
+4. "Cluster merge radius" is only used during storing "true positions" of events - the events situated closer than this distance will be grouped in clusters. Does not affect photon generation!
 
 ## Hints
-1. It is possible to activate collection of particle tracks
-2. If "Particle transport log" is activated (use "logs" button on the right of the "Simulate" button) a detailed information of particle tracking is collected (WARNING: can be huge is size for complicated detectors!). This information as well as some high level info related to tracking can be accessed on the OutputWindow.
-3. Note that Geant4 can generate particles which are not configured in the current ANTS2 simulation. If you want energy deposition of these particles also result in generation of photons, configure photon yield for "Undefined" particle in the optical properties of the relevant materials.
+1. It is possible to activate collection of particle tracks.
+2. If "Particle transport log" is activated (use "logs" button on the right of the "Simulate" button), a detailed information on particle tracking is collected (WARNING: can be huge is size for complicated detectors!). These data, in a form of a tree-like list, as well as some high level information related to tracking (e.g. list and statistics on reactions, particles, travelled distances and distributions of several parameters) can be accessed on the OutputWindow: see "Event viewer" and "particle log".
+3. Note that Geant4 can generate particles which are not configured in the current ANTS2 simulation. If you want energy deposition of these particles to result in generation of photons, configure photon yield for "Undefined" particle in the optical properties of the relevant materials.
     
+## NB
 
+* G4ants is a simple c++ / Geant4 project which only require cmake to build. One can easily modify it to provide additional functionality or modify physics.
 
+* If Ants2 is simulating in multi-thread mode, each thread will call its own instance of G4ants! Therefore, multiple copies of exchange files (except the file with geometry) are generated. 
+
+Note that 
 
 ----
 Back to [How-to guides](Howto)
