@@ -1,11 +1,11 @@
 Back to [How-to guides](Howto)
 
 ----
-# How to delegate particle simulations to Geant4
+# How to use Geant4 in ANTS2
 
 ## Requirements
 1. Install Geant4 (v 10.5+ recommended)<br>
-For example, on Ubuntu 18.04 you can use:
+For example, on Ubuntu 18.04 you can do it following [these instructions](HowtoInstallGeant4)
 ```
 export VERSION=10.5.1
 wget https://github.com/Geant4/geant4/archive/v$VERSION.tar.gz
