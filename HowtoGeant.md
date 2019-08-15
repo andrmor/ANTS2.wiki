@@ -4,7 +4,7 @@ Back to [How-to guides](Howto)
 # How to delegate particle simulations to Geant4
 
 ## Requirements
-1. Install Geant4 (v 10.5+ recommended)
+1. Install Geant4 (v 10.5+ recommended)<br>
 For example, on Ubuntu 18.04 you can use:
 ```
 export VERSION=10.5.1
