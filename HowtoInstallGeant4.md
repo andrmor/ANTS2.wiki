@@ -1,4 +1,4 @@
-Back to [How to use Geant4](HowtoGeant)
+Back to [How to use Geant4 in ANTS2](HowtoGeant)
 
 ----
 # How to install Geant4 on Ubuntu 18.04
@@ -16,7 +16,9 @@ make install
 ```
 
 As normal user, add the following line to .bashrc:
-`. /opt/geant4-install/bin/geant4.sh`
+```
+. /opt/geant4-install/bin/geant4.sh
+```
 
 ----
 Back to [How to use Geant4](HowtoGeant)
