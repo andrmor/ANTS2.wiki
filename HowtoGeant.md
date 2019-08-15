@@ -1,8 +1,8 @@
-Back to [Howto](Howto guides)
+Back to [How-to guides](Howto)
 
 ----
 # How to delegate particle simulations to Geant4
 
 
 ----
-Back to [Howto](Howto guides)
+Back to [How-to guides](Howto)
